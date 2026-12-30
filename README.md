@@ -5,16 +5,16 @@ Public website repository for <https://www.apespetcare.org.uk/>, maintained by t
 <p align="center">
   <a href="https://www.apespetcare.org.uk/"><img alt="Website: www.apespetcare.org.uk live" src="https://img.shields.io/badge/website-www.apespetcare.org.uk%20live-0f7f75"></a>
   <img alt="Status: Stable" src="https://img.shields.io/badge/status-stable-0f7f75">
-  <img alt="Version: v3.3.12" src="https://img.shields.io/badge/version-v3.3.12-0f7f75">
+  <img alt="Version: v3.4.0" src="https://img.shields.io/badge/version-v3.4.0-0f7f75">
   <img alt="Runtime: HTML with PHP support tools" src="https://img.shields.io/badge/runtime-HTML%20%2B%20PHP%20tools-245c6b">
   <img alt="Hosting: Cloudron LAMP compatible" src="https://img.shields.io/badge/hosting-Cloudron%20LAMP%20compatible-55423d">
 </p>
 
 ## Current release
 
-- Version: `v3.3.12`
+- Version: `v3.4.0`
 - Status: Stable
-- Summary: Maintenance release. The site is unchanged for visitors; it now follows the APES repository standards (Laragon preview, versions from the milestone version, tagged releases and deploys, GitHub security checks).
+- Summary: Catch-up release. Local preview uses Laravel Herd, chrome sync is checked in CI, nested error pages and legacy redirects work, and published tags deploy to Cloudron through GitHub Actions.
 - Public Change Log Hub: `/changelog/`
 - Canonical release records: root `VERSION`, root `CHANGELOG.md`, `public/VERSION`, and `public/CHANGELOG.md`
 

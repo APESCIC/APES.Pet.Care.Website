@@ -1,3 +1,43 @@
+## [3.4.0] - 2026-12-30
+
+<span class="pill pill-version">Version v3.4.0</span>
+<span class="pill pill-status">Stable</span>
+<span class="pill pill-type">Changed</span>
+
+### Summary
+
+Catch-up release of work already merged to `main`. Local preview now uses Laravel Herd, shared header and footer checks run in CI, error pages and legacy redirects work at nested addresses, and published tags deploy to Cloudron through GitHub Actions. This release also records the later Actions Cloudron deploy work that landed after the Integrations merge without its own tag.
+
+### Detailed changes
+
+- Local development moved from Laragon to Laravel Herd, with `LocalValetDriver.php` applying `public/.htaccess` and Browsersync live reload on port 3103.
+- Shared header and footer sync is checked in CI, and the chrome check stays accurate.
+- Error pages use root-relative links so nested missing addresses stay styled.
+- Legacy Care Plans and Lab Services redirects now fire.
+- `deploy-cloudron.yml` deploys a published release tag to Cloudron; merging or releasing does not deploy on its own.
+- Version files, changelog records and footer version text updated to `v3.4.0`.
+
+### Affected areas
+
+- Website: APES Pet Care Clinic public website.
+- Page or route: footer version text on every page, error pages, `/changelog/`, and the Change Log Hub.
+- Files changed: `VERSION`, `public/VERSION`, footer version text, `CHANGELOG.md`, `public/CHANGELOG.md`, `public/changelog/index.html`, Herd preview files, chrome sync, `.htaccess` redirects, error pages, and `.github/workflows/deploy-cloudron.yml`.
+- User groups affected: visitors using nested error pages or legacy Care Plans and Lab Services addresses; maintainers using local preview and tagged deploys.
+- Public impact: error pages and those redirects; version label `v3.4.0`.
+- Internal impact: GitHub issues #48, #50, #52, #53, #54 and #60. Catch-up of merged PR #51 and PR #61.
+
+### Version decision
+
+- Previous version: `v3.3.12`
+- New version: `v3.4.0`
+- Version type: Stable minor release, including the untagged `v3.3.13` Actions deploy work already on `main`
+
+### Validation
+
+- Checks run: `php84 scripts/check-site.php`, `php84 dev/sync-site-chrome.php --check`, `npx eslint .`, Herd preview, and CI on the catch-up pull request.
+- Known limitations: this catch-up records already-merged work; it does not add new visitor features beyond the Integrations and Actions deploy changes already on `main`.
+- Rollback notes: deploy the previous tag `v3.3.12`.
+
 ## [3.3.12] - 2026-11-10
 
 <span class="pill pill-version">Version v3.3.12</span>

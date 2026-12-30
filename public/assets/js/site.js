@@ -678,12 +678,6 @@
     height: 820,
   });
 
-  bindPopupLinks(".js-contact-ticket", {
-    name: "apes_contact_ticket",
-    width: 560,
-    height: 760,
-  });
-
   const isLocalFilePreview = window.location.protocol === "file:";
   const isLocalDirectoryLink = (href) => {
     if (!href) return false;

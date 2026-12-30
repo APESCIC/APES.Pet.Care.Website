@@ -97,6 +97,8 @@ Every Cloudron app is production. Read-only commands (status, logs) run freely. 
 
 ## Site specifics
 
+- Clinic contact uses MyAPES open-a-ticket (`https://myaccount.myapes.me.uk/open-a-ticket`). Live Contact Clinic buttons open that URL. Nav Contact stays on `/contact/`, which embeds the MyAPES ticket form and keeps a fallback open-a-ticket link. Chatwoot live chat and booking-form popups are unchanged. The embed token request succeeds only for origins on the MyAPES allowed-website list; adding Pet Care origins is a MyAPES Account change, not a silent production edit from this repo.
+- GitHub Actions deploy uses the `production` environment: secrets `CLOUDRON_FQDN` and `CLOUDRON_TOKEN`, variables `CLOUDRON_APP_ID`, `APP_URL` and `HEALTH_PATH`.
 - After changing `public/includes/*.html`, run `php84 dev/sync-site-chrome.php`, then `php84 dev/sync-site-chrome.php --check`.
 - Change log entries (`CHANGELOG.md`, `public/CHANGELOG.md` and the `/changelog/` page) use this shape:
 

@@ -1,3 +1,43 @@
+## [3.5.0] - 2026-12-30
+
+<span class="pill pill-version">Version v3.5.0</span>
+<span class="pill pill-status">Stable</span>
+<span class="pill pill-type">Changed</span>
+
+### Summary
+
+Clinic contact now uses MyAPES tickets. Contact Clinic opens MyAPES open-a-ticket, `/contact/` embeds the ticket form with a fallback link, and the privacy and cookies pages explain that route.
+
+### Detailed changes
+
+- Live Contact Clinic buttons open `https://myaccount.myapes.me.uk/open-a-ticket` in a new tab, without the retired Contact Centre popup.
+- `/contact/` embeds the MyAPES ticket form and keeps a fallback open-a-ticket link. Nav Contact stays on `/contact/`.
+- Privacy Policy describes MyAPES ticket contact, the personal data collected, and rights requests through the same route.
+- Cookies Policy lists the embedded MyAPES form as a third-party service on `/contact/`.
+- Booking-form popups and Chatwoot live chat are unchanged.
+- Version files, changelog records and footer version text updated to `v3.5.0`.
+
+### Affected areas
+
+- Website: APES Pet Care Clinic public website.
+- Page or route: `/contact/`, every live page’s Contact Clinic button, privacy and cookies policies, `/changelog/`.
+- Files changed: live HTML Contact Clinic links, `public/contact/index.html`, `public/assets/js/site.js`, `public/assets/theme/clinic.css`, privacy and cookies pages, `AGENTS.md`, `README.md`, `VERSION`, `public/VERSION`, footer version text, `CHANGELOG.md`, `public/CHANGELOG.md`, `public/changelog/index.html`.
+- User groups affected: visitors contacting the clinic.
+- Public impact: Contact Clinic and `/contact/` now use MyAPES tickets.
+- Internal impact: GitHub issues #68, #69, #70 and #71.
+
+### Version decision
+
+- Previous version: `v3.4.0`
+- New version: `v3.5.0`
+- Version type: Stable minor release
+
+### Validation
+
+- Checks run: `php84 scripts/check-site.php`, `php84 dev/sync-site-chrome.php --check`, `npx eslint .`, Herd preview of `/contact/`, privacy and cookies pages.
+- Known limitations: the MyAPES embed token request currently returns 403 for Pet Care origins, so the form shows “This form could not be loaded.” until those origins are added to the MyAPES allowed-website list. The fallback open-a-ticket link still works.
+- Rollback notes: deploy the previous tag `v3.4.0`.
+
 ## [3.4.0] - 2026-12-30
 
 <span class="pill pill-version">Version v3.4.0</span>

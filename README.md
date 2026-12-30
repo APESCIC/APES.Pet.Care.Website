@@ -20,7 +20,7 @@ Public website repository for <https://www.apespetcare.org.uk/>, maintained by t
 
 ## Project purpose
 
-This repository powers the APES Pet Care Clinic public website. The site explains available welfare-first support for pet owners, species-specific care routes, booking guidance, donation options, policies, and contact paths.
+This repository powers the APES Pet Care Clinic public website. The site explains available welfare-first support for pet owners, species-specific care routes, booking guidance, donation options, policies, and contact paths. Clinic contact uses MyAPES tickets: Contact Clinic opens `https://myaccount.myapes.me.uk/open-a-ticket`, and `/contact/` embeds the ticket form.
 
 The current architecture intentionally stays simple:
 
